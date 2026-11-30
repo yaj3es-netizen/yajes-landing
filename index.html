@@ -907,7 +907,7 @@ h2.display{font-family:var(--font-display);font-size:clamp(32px,3.7vw,48px);font
 .logo-track .logo-cell{flex:0 0 150px;height:64px;padding:8px 10px}
 @keyframes logoScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:560px){.logo-track .logo-cell{flex-basis:120px;height:58px}}
-@media(prefers-reduced-motion:reduce){.logo-track{animation:none;flex-wrap:wrap;width:auto}.logo-track .logo-cell{flex:1 0 33.33%}.bars i,.mini-bar{animation:none}}
+@media(prefers-reduced-motion:reduce){.logo-track{animation:none;flex-wrap:wrap;width:auto}.logo-track .logo-cell{flex:1 0 33.33%}.logo-track .logo-cell[aria-hidden="true"]{display:none}.bars i,.mini-bar,.connected i,.wa-float{animation:none}}
 .wa-float{position:fixed;left:22px;bottom:22px;z-index:70;width:52px;height:52px;border-radius:50%;background:#1FA855;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(9,13,103,.25);animation:pulse 2.8s ease-in-out infinite}
 .wa-float .ico{width:26px;height:26px}
 @media(max-width:900px){.wa-float{display:none}}
@@ -929,7 +929,7 @@ h2.display{font-family:var(--font-display);font-size:clamp(32px,3.7vw,48px);font
 [data-fast-checkout].is-loading{opacity:.9;cursor:wait;pointer-events:none}
 [data-fast-checkout].is-loading::after{content:"";display:inline-block;width:12px;height:12px;margin-inline-start:8px;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%;vertical-align:-2px;animation:fcSpin .7s linear infinite}
 @keyframes fcSpin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){[data-fast-checkout].is-loading::after{animation:none}}
+@media(prefers-reduced-motion:reduce){[data-fast-checkout].is-loading::after{animation:none}.wa-float,.connected i{animation:none}}
 </style>
 </head>
 <body>
