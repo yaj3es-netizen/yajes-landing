@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yaj3es-netizen.github.io/yajes-landing/sitemap.xml
